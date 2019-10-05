@@ -1,1 +1,2 @@
-Welcome to the articles wiki!
+ここでは私の今までに書いた記事の最終処理場です。
+好きに見てって下さい。
